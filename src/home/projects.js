@@ -6,6 +6,13 @@ const projects = [
         image: '/budget-center-banner.png',
         imageAlt: 'Budget Center project banner',
     },
+    {
+        title: 'Scripture Baseball',
+        description: 'An online implementation of scripture baseball.',
+        href: 'https://scripture-baseball.plarke.net',
+        image: '/temp.png',
+        imageAlt: 'Scripture Baseball project banner',
+    },
 ];
 
 export default projects;
